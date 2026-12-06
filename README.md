@@ -33,7 +33,7 @@
 </div>
 
 ### :man_technologist: About Me:
-Lead frontend engineer at **[WeGoTrip](https://wegotrip.com/)**, a travel platform with audio tours in 170+ countries. 4+ years building SSR and SPA products with React, Next.js and TypeScript <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">
+Lead software engineer at **[WeGoTrip](https://wegotrip.com/)**, a travel platform with audio tours in 170+ countries. 4+ years building SSR and SPA products with React, Next.js and TypeScript <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">
 
 I own the frontend architecture of three products:
 
